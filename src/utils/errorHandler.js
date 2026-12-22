@@ -117,54 +117,54 @@ export function categorizeError(error) {
 
 const UserMessages = {
     [ErrorTypes.VALIDATION]: {
-        default: 'Please check your input and try again.',
-        missing_required: "You're missing some required information. Check the command options and try again.",
-        invalid_format: 'The format you provided is incorrect. Check the command usage and try again.'
+        default: 'Bitte prüfe deine Eingabe und versuch es noch einmal.',
+        missing_required: "Dir fehlen einige Pflichtangaben. Prüfe die Befehlsoptionen und versuch es noch einmal.",
+        invalid_format: 'Das angegebene Format ist falsch. Prüfe die Befehlsnutzung und versuch es noch einmal.'
     },
     [ErrorTypes.PERMISSION]: {
-        default: "You don't have permission to do that.",
-        user_permission: "You don't have permission to use this command.",
-        bot_permission: "I don't have the permissions needed to do that in this channel."
+        default: "Dafür hast du keine Berechtigung.",
+        user_permission: "Du hast keine Berechtigung, diesen Befehl zu verwenden.",
+        bot_permission: "Mir fehlt dafür eine Berechtigung in diesem Kanal. Bitte gib mir die nötige Rolle oder Berechtigung und versuch es noch einmal."
     },
     [ErrorTypes.CONFIGURATION]: {
-        default: 'This feature is not set up yet. Ask a server administrator to configure it.',
-        missing_config: 'This feature has not been configured yet. Ask a server administrator to set it up.',
-        invalid_config: 'The server configuration for this feature is invalid. Ask a server administrator to review it.'
+        default: 'Diese Funktion ist noch nicht eingerichtet. Bitte einen Server-Admin, sie zu konfigurieren.',
+        missing_config: 'Diese Funktion wurde noch nicht konfiguriert. Bitte einen Server-Admin, sie einzurichten.',
+        invalid_config: 'Die Server-Konfiguration für diese Funktion ist ungültig. Bitte einen Server-Admin, sie zu prüfen.'
     },
     [ErrorTypes.DATABASE]: {
-        default: 'Something went wrong while saving data. Please try again in a moment.',
-        connection_failed: 'I could not reach the database. Please try again later.',
-        timeout: 'That took too long to complete. Please try again.'
+        default: 'Beim Speichern ist etwas schiefgelaufen. Bitte versuch es gleich noch einmal.',
+        connection_failed: 'Ich konnte die Datenbank nicht erreichen. Bitte versuch es später noch einmal.',
+        timeout: 'Das hat zu lange gedauert. Bitte versuch es noch einmal.'
     },
     [ErrorTypes.NETWORK]: {
-        default: 'I could not reach an external service. Please try again in a moment.',
-        timeout: 'The request timed out. Please try again.',
-        unreachable: 'The service is unavailable right now. Please try again later.'
+        default: 'Ich konnte einen externen Dienst nicht erreichen. Bitte versuch es gleich noch einmal.',
+        timeout: 'Die Anfrage hat zu lange gedauert. Bitte versuch es noch einmal.',
+        unreachable: 'Der Dienst ist gerade nicht verfügbar. Bitte versuch es später noch einmal.'
     },
     [ErrorTypes.DISCORD_API]: {
-        default: 'Discord rejected that request. Please try again in a moment.',
-        rate_limit: "You're doing that too quickly. Wait a moment and try again.",
-        forbidden: "I'm not allowed to do that here. Check my role permissions."
+        default: 'Discord hat die Anfrage abgelehnt. Bitte versuch es gleich noch einmal.',
+        rate_limit: "Das geht zu schnell. Warte einen Moment und versuch es noch einmal.",
+        forbidden: "Das darf ich hier nicht. Bitte prüfe meine Rollenberechtigungen."
     },
     [ErrorTypes.USER_INPUT]: {
-        default: 'There was a problem with your request. Check your input and try again.',
-        invalid_user: 'I could not find that user. Check the mention or ID and try again.',
-        invalid_channel: 'I could not find that channel. Check the mention or ID and try again.'
+        default: 'Mit deiner Anfrage stimmt etwas nicht. Prüfe deine Eingabe und versuch es noch einmal.',
+        invalid_user: 'Ich konnte diesen Nutzer nicht finden. Prüfe die Erwähnung oder ID und versuch es noch einmal.',
+        invalid_channel: 'Ich konnte diesen Kanal nicht finden. Prüfe die Erwähnung oder ID und versuch es noch einmal.'
     },
     [ErrorTypes.RATE_LIMIT]: {
-        default: "You're doing that too quickly. Wait a moment and try again.",
-        command_cooldown: 'This command is on cooldown. Wait before using it again.',
-        global_rate_limit: 'Discord is rate limiting requests. Wait a moment and try again.'
+        default: "Das geht zu schnell. Warte einen Moment und versuch es noch einmal.",
+        command_cooldown: 'Dieser Befehl hat gerade Cooldown. Warte kurz, bevor du ihn wieder benutzt.',
+        global_rate_limit: 'Discord begrenzt gerade die Anfragen. Warte einen Moment und versuch es noch einmal.'
     },
     [ErrorTypes.UNKNOWN]: {
-        default: 'Something went wrong. Please try again in a moment.',
-        unexpected: 'An unexpected error occurred. Please try again later.',
-        warn_failed: 'I could not warn that member. Check my permissions and role hierarchy, then try again.',
-        kick_failed: 'I could not kick that member. Check my permissions and role hierarchy, then try again.',
-        ban_failed: 'I could not ban that member. Check my permissions and role hierarchy, then try again.',
-        unban_failed: 'I could not unban that user. Check my permissions and try again.',
-        timeout_failed: 'I could not timeout that member. Check my permissions and role hierarchy, then try again.',
-        untimeout_failed: 'I could not remove the timeout. Check my permissions and try again.'
+        default: 'Da ist etwas schiefgelaufen. Bitte versuch es gleich noch einmal.',
+        unexpected: 'Ein unerwarteter Fehler ist aufgetreten. Bitte versuch es später noch einmal.',
+        warn_failed: 'Ich konnte dieses Mitglied nicht verwarnen. Prüfe meine Berechtigungen und die Rollenhierarchie und versuch es noch einmal.',
+        kick_failed: 'Ich konnte dieses Mitglied nicht kicken. Prüfe meine Berechtigungen und die Rollenhierarchie und versuch es noch einmal.',
+        ban_failed: 'Ich konnte dieses Mitglied nicht bannen. Prüfe meine Berechtigungen und die Rollenhierarchie und versuch es noch einmal.',
+        unban_failed: 'Ich konnte diesen Nutzer nicht entbannen. Prüfe meine Berechtigungen und versuch es noch einmal.',
+        timeout_failed: 'Ich konnte dieses Mitglied nicht in den Timeout setzen. Prüfe meine Berechtigungen und die Rollenhierarchie und versuch es noch einmal.',
+        untimeout_failed: 'Ich konnte den Timeout nicht aufheben. Prüfe meine Berechtigungen und versuch es noch einmal.'
     }
 };
 
