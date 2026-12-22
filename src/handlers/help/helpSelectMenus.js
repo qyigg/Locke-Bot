@@ -14,7 +14,7 @@ const BACK_BUTTON_ID = "help-back-to-main";
 const ALL_COMMANDS_ID = "help-all-commands";
 const PAGINATION_PREFIX = "help-page";
 const CATEGORY_SELECT_ID = "help-category-select";
-const FOOTER_TEXT = "Made with ❤️";
+const FOOTER_TEXT = "Mit ❤️ gemacht";
 const SUBCOMMAND_TYPE = 1;
 const SUBCOMMAND_GROUP_TYPE = 2;
 
@@ -54,7 +54,7 @@ function buildHelpEntries(command, category) {
     }
 
     const baseName = commandData.name;
-    const baseDescription = commandData.description || "No description";
+    const baseDescription = commandData.description || "Keine Beschreibung";
     const options = commandData.options || [];
 
     const entries = [];
@@ -190,7 +190,7 @@ async function createCategoryCommandsMenu(category, client) {
         const maxLength = 1000;
         if (commandMentions.length <= maxLength) {
             embed.addFields({
-                name: "Commands",
+                name: "Befehle",
                 value: commandMentions,
                 inline: false,
             });
@@ -211,7 +211,7 @@ async function createCategoryCommandsMenu(category, client) {
 
             chunks.forEach((chunk, index) => {
                 embed.addFields({
-                    name: `Commands (Part ${index + 1})`,
+                    name: `Befehle (Teil ${index + 1})`,
                     value: chunk,
                     inline: false,
                 });
@@ -308,7 +308,7 @@ export async function createAllCommandsMenu(page = 1, client) {
 
     const embed = createEmbed({
         title: "📋 All Commands",
-        description: `Browse every available command in one list. Use the page buttons below to move through the full set.`
+        description: `Durchsuche alle verfügbaren Befehle in einer Liste. Mit den Seiten-Buttons unten blätterst du durch die komplette Liste.`
     });
 
     embed.setFooter({ text: FOOTER_TEXT });
@@ -334,7 +334,7 @@ export async function createAllCommandsMenu(page = 1, client) {
             if (!chunk) continue;
 
             embed.addFields({
-                name: i === 0 ? `Commands (Page ${page})` : "Commands (cont.)",
+                name: i === 0 ? `Befehle (Seite ${page})` : "Befehle (Fortsetzung)",
                 value: chunk,
                 inline: columnCount > 1,
             });

@@ -231,19 +231,19 @@ const NOTIFICATION_DEFAULT_TITLES = {
   error: 'Fehler',
   info: 'Information',
   warning: 'Warnung',
-  primary: 'Notice',
+  primary: 'Hinweis',
 };
 
 export const USER_ERROR_TITLES = {
-  validation: 'Invalid Input',
-  permission: 'Permission Denied',
+  validation: 'Ungültige Eingabe',
+  permission: 'Keine Berechtigung',
   configuration: 'Konfigurationsfehler',
-  database: 'Database Error',
-  network: 'Network Error',
-  discord_api: 'Discord API Error',
-  user_input: 'Input Error',
-  rate_limit: 'Too Fast',
-  unknown: 'Something Went Wrong',
+  database: 'Datenbankfehler',
+  network: 'Netzwerkfehler',
+  discord_api: 'Discord-API-Fehler',
+  user_input: 'Eingabefehler',
+  rate_limit: 'Zu schnell',
+  unknown: 'Da ist etwas schiefgelaufen',
 };
 
 const USER_ERROR_COLORS = {

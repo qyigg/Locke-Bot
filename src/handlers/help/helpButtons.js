@@ -41,25 +41,25 @@ export const helpBugReportButton = {
     name: BUG_REPORT_BUTTON_ID,
     async execute(interaction, client) {
         const githubButton = new ButtonBuilder()
-            .setLabel('🐛 Report Bug on GitHub')
+            .setLabel('🐛 Bug auf GitHub melden')
             .setStyle(ButtonStyle.Link)
             .setURL('https://github.com/codebymitch/TitanBot/issues');
 
         const bugRow = new ActionRowBuilder().addComponents(githubButton);
 
         const bugReportEmbed = createEmbed({
-            title: '🐛 Bug Report',
-            description: 'Found a bug? Please report it on our GitHub Issues page!\n\n' +
-                '**When reporting a bug, please include:**\n' +
-                '• 📝 Detailed description of the issue\n' +
-                '• 📋 Steps to reproduce the problem\n' +
-                '• 📸 Screenshots if applicable\n' +
-                '• 💻 Your bot version and environment\n\n' +
-                'This helps us fix issues faster and more effectively!',
+            title: '🐛 Bug melden',
+            description: 'Einen Bug gefunden? Bitte melde ihn auf unserer GitHub-Issues-Seite!\n\n' +
+                '**Bitte gib beim Melden Folgendes an:**\n' +
+                '• 📝 Ausführliche Beschreibung des Problems\n' +
+                '• 📋 Schritte, um das Problem nachzustellen\n' +
+                '• 📸 Screenshots, falls vorhanden\n' +
+                '• 💻 Deine Bot-Version und Umgebung\n\n' +
+                'Das hilft uns, Probleme schneller und besser zu beheben!',
             color: 'error'
         });
         bugReportEmbed.setFooter({
-            text: 'TitanBot Bug Reporting System',
+            text: 'TitanBot Bug-Meldesystem',
             iconURL: client.user.displayAvatarURL()
         });
         bugReportEmbed.setTimestamp();
